@@ -6,15 +6,17 @@
 |------|--------|
 | Checkout | http://85.208.51.234:8890/ |
 | Receive wallet | `0x058556B3bfCb2DDBCF18B0F35673BDe254eCD965` |
-| Price | **19 USDT or USDC** (Polygon preferred) |
+| Price | **19 USDC** preferred on **Base** (8453) |
+| Also accepted | USDT/USDC on Polygon (137) or Ethereum (1); ETH floor on mainnet |
 | Delivery | On-chain verify → one-time download token |
 | Service | `bountyforge-pay.service` on this VPS |
 | Private key | `/root/projects/bountyforge/secrets/receive_wallet.json` (mode 600, not in git) |
+| Health | `GET /health` · product info `GET /api/info` |
 
 ### Buyer steps
-1. Send 19 USDT/USDC to the address (Polygon or Ethereum).
-2. Open checkout URL, paste tx hash, select chain.
-3. Download ZIP.
+1. Send **19 USDC** to the address on **Base** (preferred; wallet-to-wallet).
+2. Open checkout URL, confirm chain is **Base**, paste tx hash.
+3. Download ZIP (token is one-time / rate-limited).
 
 ### Operator steps (withdraw)
 1. Import private key into a secure company wallet / multisig when ready to cash out.
