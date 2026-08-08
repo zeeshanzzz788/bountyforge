@@ -51,14 +51,18 @@ TOKENS = {
 
 RPCS = {
     1: [
-        "https://cloudflare-eth.com",
-        "https://rpc.ankr.com/eth",
+        "https://ethereum.publicnode.com",
         "https://eth.llamarpc.com",
+        "https://rpc.mevblocker.io",
+        "https://1rpc.io/eth",
+        "https://cloudflare-eth.com",
     ],
     137: [
-        "https://polygon-rpc.com",
-        "https://rpc.ankr.com/polygon",
+        "https://polygon-bor.publicnode.com",
+        "https://polygon.llamarpc.com",
         "https://1rpc.io/matic",
+        "https://polygon.meowrpc.com",
+        "https://rpc-mainnet.matic.quiknode.pro",
     ],
 }
 
@@ -92,7 +96,15 @@ def rpc(chain_id: int, method: str, params: list):
     body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}).encode()
     for url in RPCS.get(chain_id, []):
         try:
-            req = Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
+            req = Request(
+                url,
+                data=body,
+                headers={
+                    "Content-Type": "application/json",
+                    "User-Agent": "BountyForgePay/1.0",
+                },
+                method="POST",
+            )
             with urlopen(req, timeout=20) as resp:
                 data = json.loads(resp.read().decode())
             if "error" in data:
