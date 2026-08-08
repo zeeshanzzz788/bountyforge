@@ -1,0 +1,43 @@
+TITLE:
+I will write a professional bug bounty or security review report
+
+CATEGORY:
+Programming & Tech → Cybersecurity & Data Protection
+
+TAGS:
+bug bounty, security report, penetration test report, OWASP, vulnerability
+
+GIG DESCRIPTION:
+Need a clear, professional vulnerability report for a bug bounty program or a client security review?
+
+I will turn your notes / draft / findings into a structured report with:
+• Clear summary and impact
+• Step-by-step reproduction
+• Root cause
+• Remediation guidance
+• Evidence placeholders formatted for HackerOne / Bugcrowd style programs
+
+What I need from you:
+• Your draft notes or raw findings
+• Target asset (and confirmation you are authorized)
+• Screenshots or request logs (redact secrets)
+
+What you get:
+• Polished Markdown report ready to submit or send to a client
+• Optional CVSS/CWE fields filled based on your evidence
+
+Not offered:
+• Unauthorized testing of systems you do not own or have permission for
+• Guaranteed bounty payouts
+
+Packages:
+Basic $39 — polish one finding
+Standard $69 — polish up to 3 findings + severity consistency pass
+Premium $119 — full multi-finding report + executive summary
+
+FAQ:
+Q: Do you hack the target for me?
+A: Only if you provide written authorization/scope and we agree in advance. Default gig is report writing from your research.
+
+Q: Which programs?
+A: Format works for HackerOne, Bugcrowd, Intigriti, YesWeHack, and private VDPs.

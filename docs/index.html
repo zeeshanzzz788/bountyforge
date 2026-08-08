@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BountyForge — Bug bounty report templates & freelance kits</title>
+  <meta name="description" content="Professional bug bounty report templates, security checklists, and freelance packages. Free open-source starter + $19 premium pack." />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #121a2b;
+      --text: #e8eefc;
+      --muted: #9db0d0;
+      --accent: #5b8cff;
+      --good: #3dd68c;
+      --border: #243049;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, #1a2a4a 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--good);
+      border: 1px solid #245c42;
+      background: #10281d;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+    }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; margin: 0.8rem 0; }
+    .lead { color: var(--muted); font-size: 1.1rem; max-width: 40rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 2rem; }
+    a.btn {
+      text-decoration: none;
+      border-radius: 10px;
+      padding: 0.75rem 1.1rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.1rem 1.2rem;
+    }
+    .card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .price {
+      margin-top: 2rem;
+      padding: 1.25rem;
+      border-radius: 14px;
+      border: 1px solid #2d4a7a;
+      background: linear-gradient(135deg, #152238, #10182a);
+    }
+    .price strong { font-size: 1.6rem; color: #fff; }
+    footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+    code { background: #0a101c; padding: 0.1rem 0.35rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Zero-investment product test</span>
+    <h1>BountyForge</h1>
+    <p class="lead">
+      Professional bug-bounty report templates, recon checklists, and freelance security service kits.
+      Free open-source starter on GitHub. Premium pack for researchers who want the full set.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" id="buy" href="#buy-section">Buy Premium — $19</a>
+      <a class="btn btn-secondary" href="https://github.com/zeeshanzzz788/bountyforge" target="_blank" rel="noopener">Free on GitHub</a>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Report templates</h3>
+        <p>IDOR, XSS, SSRF, auth bypass, SQLi, CSRF, race conditions, and more — structured for real programs.</p>
+      </div>
+      <div class="card">
+        <h3>CLI scaffold</h3>
+        <p><code>report_scaffold.py</code> creates a dated report + evidence folder in one command.</p>
+      </div>
+      <div class="card">
+        <h3>Freelance ready</h3>
+        <p>Fiverr gig copy, service SKUs, and client mini-SOW so you can sell your time at $0 listing cost.</p>
+      </div>
+    </div>
+
+    <div class="price" id="buy-section">
+      <div><strong>$19</strong> · BountyForge Premium Pack</div>
+      <p class="lead" style="margin:0.6rem 0 1rem;font-size:0.98rem">
+        Extra templates, CVSS worksheet, 30-day bounty plan, client SOW, pricing ladder.
+        Delivered as a zip download.
+      </p>
+      <a class="btn btn-primary" id="checkout" href="https://github.com/zeeshanzzz788/bountyforge#support--buy">
+        Checkout link (add Gumroad URL)
+      </a>
+      <p style="color:var(--muted);font-size:0.85rem;margin:0.8rem 0 0">
+        Operator: replace this button href with your free Gumroad/Payhip product URL (see docs/SELL.md).
+      </p>
+    </div>
+
+    <footer>
+      Built as an AI earnings capability test · Legal research tools only · MIT free tier
+    </footer>
+  </div>
+  <script>
+    // When BUY_URL is set via query ?buy=https://gumroad.com/... update button
+    const params = new URLSearchParams(location.search);
+    const buy = params.get('buy');
+    if (buy) {
+      const a = document.getElementById('checkout');
+      a.href = buy;
+      a.textContent = 'Buy Premium — $19';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+reports/
+dist/
+premium/
+*.pyc
+__pycache__/
+.DS_Store
