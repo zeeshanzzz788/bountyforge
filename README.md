@@ -54,9 +54,18 @@ GitHub: [zeeshanzzz788](https://github.com/zeeshanzzz788)
 
 ---
 
-### Support / buy
+### Support / buy (crypto — automated)
 
-When the store link is live, it will appear here and on the landing page.
+**Premium Pack = 19 USDT or USDC** (Polygon recommended for low fees).
+
+| | |
+|--|--|
+| **Checkout (auto delivery)** | http://85.208.51.234:8890/ |
+| **Landing** | https://zeeshanzzz788.github.io/bountyforge/ |
+| **Receive address (EVM)** | `0x058556B3bfCb2DDBCF18B0F35673BDe254eCD965` |
+| **Accepted** | USDT / USDC on Polygon or Ethereum; native ETH floor supported |
+
+Flow: pay on-chain → paste tx hash on checkout → ZIP unlocks automatically.
 
 - Free: star this repo, use the templates
-- Paid: Premium Pack ($19) — [set up in SELL.md]
+- Paid: Premium Pack via crypto checkout above

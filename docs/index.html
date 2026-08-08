@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BountyForge — Bug bounty report templates & freelance kits</title>
-  <meta name="description" content="Professional bug bounty report templates, security checklists, and freelance packages. Free open-source starter + $19 premium pack." />
+  <meta name="description" content="Professional bug bounty report templates, security checklists, and freelance packages. Free open-source starter + $19 premium pack. Pay with crypto (USDT/USDC)." />
   <style>
     :root {
       --bg: #0b1220;
@@ -64,65 +64,61 @@
       background: linear-gradient(135deg, #152238, #10182a);
     }
     .price strong { font-size: 1.6rem; color: #fff; }
+    .addr {
+      word-break: break-all;
+      background: #0a101c;
+      padding: 0.5rem 0.7rem;
+      border-radius: 8px;
+      font-family: ui-monospace, monospace;
+      font-size: 0.9rem;
+    }
     footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
     code { background: #0a101c; padding: 0.1rem 0.35rem; border-radius: 4px; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <span class="badge">Zero-investment product test</span>
+    <span class="badge">Crypto checkout live</span>
     <h1>BountyForge</h1>
     <p class="lead">
       Professional bug-bounty report templates, recon checklists, and freelance security service kits.
-      Free open-source starter on GitHub. Premium pack for researchers who want the full set.
+      Free open-source starter on GitHub. Premium pack unlocks via <strong>USDT/USDC crypto</strong> — automated delivery.
     </p>
     <div class="actions">
-      <a class="btn btn-primary" id="buy" href="#buy-section">Buy Premium — $19</a>
+      <a class="btn btn-primary" href="http://85.208.51.234:8890/">Buy with crypto — $19 USDT</a>
       <a class="btn btn-secondary" href="https://github.com/zeeshanzzz788/bountyforge" target="_blank" rel="noopener">Free on GitHub</a>
     </div>
 
     <div class="grid">
       <div class="card">
         <h3>Report templates</h3>
-        <p>IDOR, XSS, SSRF, auth bypass, SQLi, CSRF, race conditions, and more — structured for real programs.</p>
+        <p>IDOR, XSS, SSRF, auth bypass, SQLi, CSRF, race conditions — structured for real programs.</p>
       </div>
       <div class="card">
         <h3>CLI scaffold</h3>
         <p><code>report_scaffold.py</code> creates a dated report + evidence folder in one command.</p>
       </div>
       <div class="card">
-        <h3>Freelance ready</h3>
-        <p>Fiverr gig copy, service SKUs, and client mini-SOW so you can sell your time at $0 listing cost.</p>
+        <h3>On-chain checkout</h3>
+        <p>Send USDT/USDC on Polygon or Ethereum → paste tx hash → automatic ZIP download. No bank required.</p>
       </div>
     </div>
 
     <div class="price" id="buy-section">
-      <div><strong>$19</strong> · BountyForge Premium Pack</div>
+      <div><strong>$19 USDT/USDC</strong> · BountyForge Premium Pack</div>
       <p class="lead" style="margin:0.6rem 0 1rem;font-size:0.98rem">
-        Extra templates, CVSS worksheet, 30-day bounty plan, client SOW, pricing ladder.
-        Delivered as a zip download.
+        Company receive wallet (EVM):
       </p>
-      <a class="btn btn-primary" id="checkout" href="https://github.com/zeeshanzzz788/bountyforge#support--buy">
-        Checkout link (add Gumroad URL)
-      </a>
-      <p style="color:var(--muted);font-size:0.85rem;margin:0.8rem 0 0">
-        Operator: replace this button href with your free Gumroad/Payhip product URL (see docs/SELL.md).
+      <p class="addr">0x058556B3bfCb2DDBCF18B0F35673BDe254eCD965</p>
+      <p class="lead" style="margin:1rem 0;font-size:0.95rem">
+        Preferred: <strong>19 USDT on Polygon</strong> (low fees). Then open the checkout to claim your download.
       </p>
+      <a class="btn btn-primary" href="http://85.208.51.234:8890/">Open automated checkout</a>
     </div>
 
     <footer>
-      Built as an AI earnings capability test · Legal research tools only · MIT free tier
+      Legal digital goods · Receive-only wallet for company research · Free tier MIT on GitHub
     </footer>
   </div>
-  <script>
-    // When BUY_URL is set via query ?buy=https://gumroad.com/... update button
-    const params = new URLSearchParams(location.search);
-    const buy = params.get('buy');
-    if (buy) {
-      const a = document.getElementById('checkout');
-      a.href = buy;
-      a.textContent = 'Buy Premium — $19';
-    }
-  </script>
 </body>
 </html>

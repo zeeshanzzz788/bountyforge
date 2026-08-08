@@ -1,6 +1,9 @@
 reports/
 dist/
 premium/
+secrets/
 *.pyc
 __pycache__/
 .DS_Store
+/var/
+*.db
